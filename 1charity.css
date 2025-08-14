@@ -1,0 +1,87 @@
+html {
+    background-color: gray;
+}
+
+.page-title {
+    color: white;
+    font-family:monospace;
+    font-size: 50px;
+}
+
+.what-label {
+    color: white;
+    font-family:monospace;
+    font-size: 25px;
+}
+
+.why-label {
+    color: white;
+    font-family:monospace;
+    font-size: 25px;
+}
+
+.so-label {
+    color: white;
+    font-family: monospace;
+    font-size: 25px;
+}
+
+.or-label {
+    color: white;
+    font-family: monospace;
+    font-size: 25px;
+}
+
+.what {
+    padding: 0px 0px 10px;
+    color: rgb(255, 255, 255);
+    font-family: cursive;
+    font-size: 15px;
+}
+
+.why {
+    padding: 0px 0px 10px;
+    color: white;
+    font-family: cursive;
+    font-size: 15px;
+}
+
+.so {
+    padding: 0px 0px 10px;
+    color: white;
+    font-family: cursive;
+    font-size: 15px
+}
+
+.or {
+    padding: 0px 0px 10px;
+    color: white;
+    font-family: cursive;
+    font-size: 15px
+}
+
+@media (width<600px) {
+    html {
+        background-color: gray;
+    }
+
+   #stupid-dog {
+    width: 150px;
+    height: 100px;
+   }
+
+   #stupid-cat {
+    width: 150px;
+    height: 100px;
+   }
+
+   #stupid-bird {
+    width: 100px;
+    height: 100px;
+   }
+
+   #jerry {
+    width: 100px;
+    height: 150px;
+   }
+} 
